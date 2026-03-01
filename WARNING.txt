@@ -1,0 +1,15 @@
+my name is 7uk/liner just so you know all the other files do not WORK except RUN pls inside of the flash drive on the path enter cmd and enter this cmd
+
+
+
+
+cd D:\idk
+DEV-Launcher.cmd
+
+
+
+
+should work
+
+
+-zoony
